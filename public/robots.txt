@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andrewmadume.github.io/ab-school-uniforms-stationery/sitemap.xml
